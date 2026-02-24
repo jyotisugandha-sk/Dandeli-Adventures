@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pradeep Adventures</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+ <link rel="icon" href="favicon.png" type="image/x-icon">
+
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="logo"></div>
+<div class="navbar">
+  <a href="index.html" class="logo">
+    <img src="images/logo.png" alt="Dandeli Adventures">
+  </a>
+</div>
+
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <img src="hero-image.jpeg" alt="Pradeep Adventures" class="hero-image">
+
+    <div class="hero-overlay">
+        <h1>Welcome to Dream Dandeli</h1>
+        <p>Experience Adventure & Nature at its Best</p>
+        <a href="#rooms" class="btn">Book Now</a>
+    </div>
+</section>
+
+
+<!-- Booking / Enquiry Section -->
+<section class="booking-hero">
+    <div class="booking-overlay">
+        <p class="booking-subtitle">FIND YOUR PERFECT STAY</p>
+        <h1 class="booking-title">
+            EXPERIENCE THE LUXURY<br>
+            RESORT
+        </h1>
+    </div>
+
+    <form class="booking-form" id="enquiryForm">
+        <div class="form-group">
+            <label>Name</label>
+            <input type="text" id="name" placeholder="Place your full name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" id="phone" placeholder="Phone" required>
+        </div>
+
+        <div class="form-group">
+            <label>Check in</label>
+            <input type="date" id="checkin" required>
+        </div>
+
+        <div class="form-group">
+            <label>Check out</label>
+            <input type="date" id="checkout" required>
+        </div>
+
+        <div class="form-group">
+            <label>People</label>
+            <input type="number" id="people" placeholder="Total People" required>
+        </div>
+
+        <button type="submit" class="enquire-btn">ENQUIRE NOW</button>
+    </form>
+</section>
+
+
+<!-- Why Choose Us Section -->
+<section id="why-choose-us" style="padding: 60px 20px; background-color: #f5f5f5; text-align: center;">
+    <h2 style="color: #064e3b; font-size: 36px; margin-bottom: 40px; font-family: 'Georgia',Sans-serif;">
+        WHY CHOOSE US
+    </h2>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+        <!-- Item 1 -->
+        <div style="background-color: #ffffff; padding: 30px; flex: 1 1 200px; max-width: 250px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-radius: 8px; 'Georgia'; font-family: 'Georgia',Sans-serif;">
+            <h3 style="font-size: 20px; margin-bottom: 10px; font-family: 'Georgia',Sans-serif;">1. FRIENDLY TEAM</h3>
+            <p>The resort staff ensures your stay is comfortable, fun, and filled with unforgettable memories.</p>
+        </div>
+        <!-- Item 2 -->
+        <div style="background-color: #ffffff; padding: 30px; flex: 1 1 200px; max-width: 250px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-radius: 8px; font-family: 'Georgia',Sans-serif;">
+            <h3 style="font-size: 20px; margin-bottom: 10px; font-family: 'Georgia',Sans-serif;">2. SAFETY FIRST</h3>
+            <p>All activities like kayaking and river rafting are guided by trained experts with top-quality safety gear.</p>
+        </div>
+        <!-- Item 3 -->
+        <div style="background-color: #ffffff; padding: 30px; flex: 1 1 200px; max-width: 250px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-radius: 8px;">
+            <h3 style="font-size: 20px; margin-bottom: 10px; font-family: 'Georgia',Sans-serif;">3. ALL-SEASON DESTINATION</h3>
+            <p>Enjoy pleasant weather year-round, whether it’s breezy summers, frosty winters, or fun rainy days.</p>
+        </div>
+        <!-- Item 4 -->
+        <div style="background-color: #ffffff; padding: 30px; flex: 1 1 200px; max-width: 250px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-radius: 8px;">
+            <h3 style="font-size: 20px; margin-bottom: 10px; font-family: 'Georgia',Sans-serif;">4. CLOSE TO NATURE</h3>
+            <p>Experience the untouched beauty of the jungle, preserved for your relaxation and exploration.</p>
+        </div>
+    </div>
+</section>
+
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+  <div class="about-container">
+    <div class="about-image">
+      <img src="about-image.jpeg" alt="About Fly Wings Resort">
+    </div>
+    <div class="about-text">
+      <h5>ABOUT US</h5>
+      <h2>YOUR PREMIER DESTINATION FOR HOTEL AND RESORT BOOKINGS</h2>
+      <p>Not only offers an extensive range of accommodations but also prioritizes convenience and customer satisfaction.</p>
+      <a href="#rooms" class="btn">READ MORE</a>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Rooms / Packages Section -->
+  <section id="rooms" class="section">
+    <h2>Our Rooms</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="room1.jpeg" alt="Deluxe Room">
+        <h3>Deluxe Room</h3>
+        <p>Comfortable room with modern amenities.</p>
+              </div>
+      <div class="card">
+        <img src="room2.jpeg" alt="Family Suite">
+        <h3>Family Suite</h3>
+        <p>Spacious suite perfect for families.</p>
+        
+      </div>
+      <div class="card">
+        <img src="room3.jpeg" alt="Tent Stay">
+        <h3>Tent Stay</h3>
+        <p>Experience nature closely with our tent stay.</p>
+             </div>
+    </div>
+  </section>
+
+  <!-- Activities Section -->
+  <section id="activities" class="section">
+    <h2>Activities</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="rafting.jpg" alt="Rafting">
+        <h3>River Rafting</h3>
+      </div>
+      <div class="card">
+        <img src="trekking.png" alt="Trekking">
+        <h3>Trekking</h3>
+      </div>
+      <div class="card">
+        <img src="campfire.png" alt="Campfire">
+        <h3>Campfire Nights</h3>
+      </div>
+      <div class="card">
+        <img src="wildlife.png" alt="Wildlife Safari">
+        <h3>Wildlife Safari</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="gallery1.jpg" alt="Gallery Image">
+      <img src="gallery2.jpeg" alt="Gallery Image">
+      <img src="gallery3.jpg" alt="Gallery Image">
+      <img src="gallery4.jpeg" alt="Gallery Image">
+      <img src="gallery5.jpeg" alt="Gallery Image">
+      <img src="gallery6.jpeg" alt="Gallery Image">
+     <img src="gallery7.jpeg" alt="Gallery Image">
+     <img src="gallery8.jpeg" alt="Gallery Image">
+    </div>
+  </section>
+
+<!-- Contact Section -->
+  <section id="contact">
+    <h2 class="contact-title">Contact Us</h2>
+
+    <div class="contact-info">
+        <p>📞 <strong>+91 7204925853</strong></p>
+        <p>📍 <strong>Dandeli, Karnataka, India</strong></p>
+    </div>
+
+    <!-- WhatsApp Button -->
+    <div class="whatsapp-contact">
+        <button onclick="openWhatsApp()" class="whatsapp-btn">
+            💬 Chat on WhatsApp
+        </button>
+    </div>
+</section>
+
+
+<section id="reach-dandeli">
+    <p class="reach-subtitle">REACH DANDELI</p>
+    <h2 class="reach-title">HOW TO REACH DANDELI</h2>
+
+    <div class="reach-icon">
+        🚌
+    </div>
+
+    <h3 class="reach-by">BY BUS</h3>
+
+    <p class="reach-desc">
+        Upon arriving in Dandeli, contact <strong>Pradeep Adventures</strong> at
+        <strong>+91 7204925853</strong> via call or WhatsApp.
+        Let us take care of the rest and ensure you enjoy a relaxing and memorable stay.
+    </p>
+
+    <div class="reach-cards">
+        <div class="reach-card">
+            <h4>1. BANGALORE TO DANDELI:</h4>
+            <p>
+                You can find direct buses from Bangalore to Dandeli, including overnight and luxury options.
+                The journey takes about 10–12 hours.
+            </p>
+        </div>
+
+        <div class="reach-card">
+            <h4>2. HYDERABAD TO DANDELI:</h4>
+            <p>
+                There are no direct buses from Hyderabad to Dandeli.
+                You can travel to Hubli first and then continue 75 km to Dandeli by taxi or local bus.
+            </p>
+        </div>
+
+        <div class="reach-card">
+            <h4>3. PUNE TO DANDELI:</h4>
+            <p>
+                There are no direct buses from Pune to Dandeli.
+                Travel to Hubli (75 km) or Belgaum (85 km), then proceed to Dandeli.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="reach-train">
+    <div class="train-header">
+        <div class="train-icon">🚆</div>
+        <h3>BY TRAIN</h3>
+        <p>
+            Upon arriving in Dandeli, contact <strong>Pradeep Adventures</strong> at
+            <strong>+91 7204925853</strong> via call or WhatsApp for a seamless and memorable stay.
+            We'll make sure your experience is truly exceptional!
+        </p>
+    </div>
+
+    <div class="train-cards">
+        <div class="train-card">
+            <h4>1. BANGALORE TO DANDELI BY TRAIN:</h4>
+            <p>
+                You can take a train from Bangalore to Hubballi, Dharwad, or Alnavar and then travel to Dandeli.
+                From Hubballi/Dharwad/Alnavar, it’s about 75/55/35 km to Dandeli.
+                Hire a taxi or take a bus for the final leg.
+            </p>
+        </div>
+
+        <div class="train-card">
+            <h4>2. HYDERABAD TO DANDELI BY TRAIN:</h4>
+            <p>
+                Catch a train from Hyderabad to Hubballi and then take a taxi or bus
+                to cover the remaining 70–80 km to reach Dandeli.
+            </p>
+        </div>
+
+        <div class="train-card">
+            <h4>3. PUNE TO DANDELI BY TRAIN:</h4>
+            <p>
+                You can take a train from Pune to Hubli, Belgaum, or Alnavar.
+                From Hubli/Belgaum/Alnavar, it’s a 75/85/35 km journey to Dandeli by taxi or bus.
+            </p>
+        </div>
+
+        <div class="train-card">
+            <h4>4. KERALA CITIES TO DANDELI BY TRAIN:</h4>
+            <p>
+                From Kochi, Kasaragod, or Thiruvananthapuram, take trains to Karwar or Londa.
+                From Karwar (110 km) or Londa (45 km), hire a taxi or take a bus to Dandeli.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="reach-flight">
+    <div class="flight-header">
+        <div class="flight-icon">✈️</div>
+        <h2>BY FLIGHT</h2>
+        <p>
+            Upon arriving in Dandeli, contact <strong>Dandeli Adventures</strong> via call or WhatsApp
+            at <strong>+917204925853</strong> to ensure you have an unforgettable stay.
+            Get ready to enjoy the scenic beauty and thrilling adventures that Dandeli has to offer,
+            making your trip a memorable one!
+        </p>
+    </div>
+
+    <div class="flight-cards">
+        <div class="flight-card">
+            <h3>1. HUBLI AIRPORT (HBX):</h3>
+            <p>
+                Dandeli is about 74 kilometers (46 miles) away from Hubli Airport, which offers
+                domestic flights. This is the closest airport to Dandeli.
+            </p>
+        </div>
+
+        <div class="flight-card">
+            <h3>2. GOA INTERNATIONAL AIRPORT (GOI):</h3>
+            <p>
+                Located around 146 kilometers (91 miles) from Dandeli, Goa International Airport
+                is a major airport in the region, offering both domestic and international flights.
+                Though it's a bit farther, it's still a good option for travel.
+            </p>
+        </div>
+
+        <div class="flight-card">
+            <h3>3. BELGAUM AIRPORT (IXG):</h3>
+            <p>
+                Belgaum Airport is about 110 kilometers (68 miles) from Dandeli and provides domestic
+                flights, making it another convenient choice for reaching Dandeli.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="best-time">
+    <p class="small-title">VISIT DANDELI</p>
+    <h2 class="main-title">BEST TIME TO VISIT DANDELI</h2>
+
+    <div class="time-grid">
+        <!-- Column 1 -->
+        <div class="time-box">
+            <div class="icon">📅</div>
+            <h3>OCTOBER TO JANUARY</h3>
+            <p>
+                Dandeli is at its best during this era. Forest is lush green after the monsoon season.
+                Waterfalls are at full force, the weather is pleasant, Wildlife is extremely active.
+                River rafting Kali starts during this season. you may be among the primary to have
+                interaction during this thrilling adventure activity if you visit Dandeli during
+                this season.
+            </p>
+        </div>
+
+        <!-- Divider -->
+        <div class="divider"></div>
+
+        <!-- Column 2 -->
+        <div class="time-box">
+            <div class="icon">📅</div>
+            <h3>FEBRUARY TO MAY</h3>
+            <p>
+                Forest starts getting dry. Trees start shedding leaves. But this is often the season
+                to witness harvesting. Best time to go to tribal villages and skill their culture
+                and heritage. Many cultural activities occur during this era. This season is
+                additionally best for water activities. Hike within the forest and shake that heat.
+                Take a dip in natural pools. River rafting continues during this season also.
+                you'll combine rafting with many other water activities.
+            </p>
+        </div>
+
+        <!-- Divider -->
+        <div class="divider"></div>
+
+        <!-- Column 3 -->
+        <div class="time-box">
+            <div class="icon">📅</div>
+            <h3>JUNE TO SEPTEMBER</h3>
+            <p>
+                This is the monsoon season at Dandeli. Dandeli gets many rain. Drench yourself in rain,
+                engage in farming activities together with local farmers. this might be the foremost
+                effective time to travel DudhSagar falls. Best is to trek from Castlerock while relish
+                many other small flows and waterfalls along the way. River rafting isn't conducted
+                during this season. Avoid your visit if you're keen on river rafting.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+  
+
+<footer class="site-footer">
+
+  <!-- Top Logo -->
+  <div class="footer-logo-top">
+    <img src="images/logo.png" alt="Fly Wings Resort Logo">
+  </div>
+
+
+      <div class="footer-container">
+
+        <!-- Company -->
+        <div class="footer-column">
+            <h4>COMPANY</h4>
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Team</a></li>
+            </ul>
+        </div>
+
+        <!-- Quick Link -->
+        <div class="footer-column">
+            <h4>QUICK LINK</h4>
+            <ul>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Career</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Testimonials</a></li>
+            </ul>
+        </div>
+
+        <!-- Useful Link -->
+        <div class="footer-column">
+            <h4>USEFUL LINK</h4>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Knowledgebase</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Work Hours -->
+        <div class="footer-column work-hours">
+            <h4>WORK HOURS</h4>
+
+            <div class="hours-row">
+                <span>Mon - Wed:</span>
+                <span>9AM - 4PM</span>
+            </div>
+
+            <hr>
+
+            <div class="hours-row">
+                <span>Thur - Fri:</span>
+                <span>9AM - 5PM</span>
+            </div>
+
+            <hr>
+
+            <div class="hours-row">
+                <span>Weekend:</span>
+                <span>Open for you</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+        <p>© 2025 Dandeli Wild Packages <span>by Digital Dandeli</span></p>
+
+        <div class="social-icons">
+            <a href="#">ⓕ</a>
+            <a href="#">ⓧ</a>
+            <a href="#">▶</a>
+        </div>
+    </div>
+</footer>
+
+<!-- Floating Call Button (Left) -->
+<a href="tel:+917204925853" class="floating-call" aria-label="Call Us">
+  📞
+</a>
+
+<!-- Floating WhatsApp Button (Right) -->
+<a href="https://wa.me/917204925853" target="_blank" class="floating-whatsapp" aria-label="WhatsApp Us">
+  💬
+</a>
+
+
+</body>
+</html>
